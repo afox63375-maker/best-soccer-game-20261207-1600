@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kampung Kickoff — sepak bola 5 lawan 5 di browser: Elang FC vs Komodo FC, operan, tembakan melambung, stamina, dan penonton yang bereaksi.">
+<meta name="theme-color" content="#14261a">
+<title>Kampung Kickoff — 5v5 Street Soccer</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #14261a; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Dibaca nyaring, tidak ditampilkan: baris status untuk pembaca layar. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Kampung Kickoff: sepak bola 5 lawan 5, Elang FC melawan Komodo FC"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
